@@ -1,0 +1,115 @@
+/* General Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #333; /* Dark outer background */
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+}
+
+.app-container {
+    width: 100%;
+    max-width: 1200px;
+    background-color: #e5e5e5; /* Light gray main background */
+    border: 1px solid #000;
+}
+
+header {
+    background-color: #000;
+    color: #fff;
+    padding: 15px 20px;
+}
+
+header h1 {
+    font-size: 1.2rem;
+    font-weight: normal;
+}
+
+main {
+    padding: 20px;
+}
+
+/* Search Container */
+.search-container {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+#searchInput {
+    flex: 1;
+    padding: 10px 15px;
+    border: 1px solid #666;
+    background-color: transparent;
+    font-size: 1rem;
+}
+
+/* Buttons and Flex-box */
+.buttons-container {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.dark-btn {
+    background-color: #000;
+    color: #fff;
+    border: none;
+    padding: 12px 20px;
+    cursor: pointer;
+    font-size: 1rem;
+    transition: background-color 0.2s;
+}
+
+#searchBtn {
+    width: 120px;
+}
+
+.dark-btn:hover {
+    background-color: #444;
+}
+
+/* Table Styling */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 30px;
+}
+
+th, td {
+    border: 1px solid #666;
+    padding: 12px;
+    text-align: left;
+    color: #000;
+}
+
+th {
+    font-weight: normal;
+}
+
+.name-cell {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.name-cell img {
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+    border: 1px solid #000;
+    object-fit: cover;
+}
+
+.gender-title {
+    margin-bottom: 10px;
+    font-size: 1.2rem;
+    font-weight: bold;
+}

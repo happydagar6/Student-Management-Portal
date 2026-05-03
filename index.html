@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Portal</title>
+</head>
+<body>
+
+    <div class="app-container">
+        <header>
+            <h1>Student Portal</h1>
+        </header>
+
+        <main>
+            <div class="search-container">
+                <input type="text" id="searchInput" placeholder="Search for students...">
+                <button id="searchBtn" class="dark-btn">
+                    Search
+                </button>
+            </div>
+
+            <div class="buttons-container">
+                <button id="sortAZ" class="dark-btn">Sort A&rarr;Z</button>
+                <button id="sortZA" class="dark-btn">Sort Z&rarr;A</button>
+                <button id="sortMarks" class="dark-btn">Sort By Marks</button>
+                <button id="sortPassing" class="dark-btn">Sort By Passing</button>
+                <button id="sortClass" class="dark-btn">Sort By Class</button>
+                <button id="sortGender" class="dark-btn">Sort By Gender</button>
+            </div>
+
+            <div id="tableContainer">
+                <!-- Tables will be injected here via JavaScript -->
+            </div>
+        </main>
+    </div>
+    
+<script src="script.js"></script>
+</body>
+</html>
